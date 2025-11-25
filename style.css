@@ -1,0 +1,37 @@
+body {
+    background-color: black;
+}
+
+.video {
+    text-align: center;
+    color: white;
+}
+
+.AUDIO {
+    text-align: center;
+    color: white;
+}
+
+.AUDIO1{
+    margin-left: 100px;
+}
+
+.AUDIO2{
+    margin-left: 100px;
+}
+
+.AUDIO3{
+    margin-left: 100px;
+}
+
+.VIDEO1{
+    margin-left: 100px;
+}
+
+.VIDEO2{
+    margin-left: 100px;
+}
+
+.VIDEO3{
+    margin-left: 100px;
+}
